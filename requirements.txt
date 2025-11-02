@@ -1,0 +1,16 @@
+# FastAPI and related
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Email reading
+# imaplib is part of Python standard library, no need to install
+
+# Data validation
+pydantic>=2.0.0
+
+# AI service (as per plan)
+litellm>=1.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
